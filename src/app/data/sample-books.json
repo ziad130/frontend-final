@@ -1,0 +1,57 @@
+[
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "isbn": "978-0-7432-7356-5",
+    "publicationYear": 1925,
+    "genre": "Fiction",
+    "description": "A classic American novel set in the Jazz Age.",
+    "price": 12.99,
+    "stock": 15,
+    "coverImage": "https://example.com/gatsby.jpg"
+  },
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "isbn": "978-0-06-112008-4",
+    "publicationYear": 1960,
+    "genre": "Fiction",
+    "description": "A classic of modern American literature.",
+    "price": 14.99,
+    "stock": 20,
+    "coverImage": "https://example.com/mockingbird.jpg"
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "isbn": "978-0-452-28423-4",
+    "publicationYear": 1949,
+    "genre": "Dystopian Fiction",
+    "description": "A dystopian social science fiction novel.",
+    "price": 13.99,
+    "stock": 25,
+    "coverImage": "https://example.com/1984.jpg"
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "isbn": "978-0-14-143951-8",
+    "publicationYear": 1813,
+    "genre": "Romance",
+    "description": "A classic romance novel.",
+    "price": 11.99,
+    "stock": 30,
+    "coverImage": "https://example.com/pride.jpg"
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "isbn": "978-0-316-76948-0",
+    "publicationYear": 1951,
+    "genre": "Fiction",
+    "description": "A coming-of-age novel.",
+    "price": 12.99,
+    "stock": 18,
+    "coverImage": "https://example.com/catcher.jpg"
+  }
+]

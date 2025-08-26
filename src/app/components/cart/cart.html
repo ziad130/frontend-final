@@ -1,0 +1,52 @@
+<div class="cart-container">
+  <div class="container">
+    <h1>Shopping Cart</h1>
+    
+    <div *ngIf="cartItems.length === 0" class="empty-cart">
+      <p>Your cart is empty</p>
+      <a routerLink="/books" class="btn btn-primary">Continue Shopping</a>
+    </div>
+    
+    <div *ngIf="cartItems.length > 0" class="cart-content">
+      <div class="cart-items">
+        <div *ngFor="let book of cartItems" class="cart-item">
+          <div class="item-image">
+            <img [src]="book.coverImage || book.image || 'https://via.placeholder.com/100x150'" [alt]="book.title">
+          </div>
+          
+          <div class="item-details">
+            <h3>{{ book.title }}</h3>
+            <p class="author">by {{ book.author }}</p>
+            <p class="price">${{ book.price }}</p>
+          </div>
+          
+          <div class="item-actions">
+            <button class="btn btn-danger" (click)="removeFromCart(book)">Remove</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="cart-summary">
+        <h3>Order Summary</h3>
+        <div class="summary-row">
+          <span>Subtotal:</span>
+          <span>${{ totalAmount.toFixed(2) }}</span>
+        </div>
+        <div class="summary-row">
+          <span>Shipping:</span>
+          <span>Free</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total:</span>
+          <span>${{ totalAmount.toFixed(2) }}</span>
+        </div>
+        
+        <div class="cart-actions">
+          <button class="btn btn-primary" (click)="checkout()">Proceed to Checkout</button>
+          <button class="btn btn-outline" (click)="clearCart()">Clear Cart</button>
+          <a routerLink="/books" class="btn btn-outline">Continue Shopping</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
